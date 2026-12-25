@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleExecutable</key><string>Kerlip</string>
+  <key>CFBundleName</key><string>Kerlip</string>
+  <key>CFBundleDisplayName</key><string>Kerlip</string>
+  <key>CFBundleIdentifier</key><string>my.kerlip.gazecontrol</string>
+  <key>CFBundleVersion</key><string>4</string>
+  <key>CFBundleShortVersionString</key><string>0.3.0</string>
+  <key>CFBundleIconFile</key><string>Kerlip</string>
+  <key>CFBundleDevelopmentRegion</key><string>ms</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>NSCameraUsageDescription</key><string>Kerlip menggunakan kamera MacBook untuk mengesan gerakan kepala, pandangan dan kelipan mata. Imej diproses pada Mac ini tanpa dirakam atau dihantar.</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSHumanReadableCopyright</key><string>Uses Google MediaPipe Face Mesh V2 (Apache 2.0).</string>
+</dict></plist>
