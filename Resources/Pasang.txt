@@ -1,0 +1,36 @@
+KERLIP 0.3.0 BETA   •   SyizzStudio
+MacBook dengan kamera terbina dalam, macOS 14 atau lebih baharu
+Apple Silicon dan Intel
+
+1   Tutup Kerlip yang lama dahulu. Seret ikon Kerlip ke Applications.
+    Jika anda menggunakan folder Applications sendiri, ganti aplikasi
+    di lokasi asal. Elakkan menyimpan dua salinan. Keluarkan imej cakera.
+2   Buka Kerlip dari Applications. Binaan ini ditandatangani secara
+    tempatan dan belum dinotarisasi oleh Apple. Jika disekat, pastikan
+    sumber dan integriti fail sebelum merujuk panduan Apple di bawah.
+    Jangan teruskan jika Mac melaporkan perisian berbahaya atau fail rosak.
+3   Pilih 1, 5 atau 9 titik, hidupkan kamera dan benarkan akses kamera.
+    Ikut setiap titik dengan mata serta sedikit gerakan kepala.
+    Cuba dahulu dalam Latihan. Tekan Selesai untuk kembali ke panel.
+4   Pilih Benarkan kawalan. Dalam System Settings → Privacy & Security,
+    benarkan Kerlip sahaja di Accessibility atau Device Control and Data Access
+    untuk mengawal kursor pada Mac. Mac mungkin perlu kebenaran baharu
+    selepas kemas kini. Jika akses lama gagal, keluarkan entri Kerlip sahaja
+    dan tambah semula salinan yang baharu dipasang.
+5   Tekan Aktifkan kursor dan lepaskan trackpad. Untuk jeda, gerakkan
+    trackpad, tekan Control + Option + K atau pejam mata 1.2 saat.
+    Untuk mula semula, tekan Kalibrasi semula di panel atau menu ikon mata.
+
+Klik dengan kelipan memerlukan kedua-dua mata ditutup 280–880 ms.
+Ulang dalam 550 ms untuk klik dua kali. Hidupkan suis Pusing kepala jika mahu.
+Pusing kiri atau kanan lebih kurang 22°, tahan setengah saat dan hadap
+tengah semula. Desktop menukar ruang seperti leretan tiga jari.
+Sediakan sekurang-kurangnya dua ruang dan pastikan Control + ← atau →
+berfungsi. Pilih Tetingkap untuk bertukar dalam desktop yang sama.
+
+Binaan percubaan. Gerakan, klik atau pertukaran tetingkap boleh tersilap.
+Elakkan tugas sensitif dan simpan kerja sebelum mencuba. Imej kamera
+diproses pada Mac sahaja. Matikan kamera untuk mengosongkan kalibrasi.
+
+https://syizzstudio.com/kerlip/
+https://support.apple.com/en-us/102445

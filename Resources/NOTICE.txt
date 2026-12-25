@@ -1,0 +1,19 @@
+Kerlip 0.3 • A local experiment for macOS
+
+The bundled Mesh model is a conversion of the face_landmarks_detector.tflite
+component of Google's MediaPipe Face Landmarker, Face Mesh V2.
+Copyright Google LLC / The MediaPipe Authors. Licensed under the Apache
+License, Version 2.0. See Apache-2.0.txt.
+
+Source and model information
+https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MediaPipe%20Face%20Mesh%20V2.pdf
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+SHA-256 of face_landmarker.task
+64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff
+
+Changes for Kerlip
+Converted the landmark model to Core ML FP16 with the original weights.
+The graph uses RGB image input with 1/255 scaling, NCHW internal layers,
+flat XYZ landmarks, sigmoid face probability and no tongue output.
+No Google or Apple affiliation or endorsement is implied.
